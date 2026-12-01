@@ -1,3 +1,7 @@
 je suis
 lkjhgfcx
+<<<<<<< HEAD
 3asba w dhrareha zeb el 9adhi fi tremha feha ton feha lbon yod5l zebi kel 9ton feha tach feha rech yod5l zebi ki l7nach
+=======
+t7chi fih
+>>>>>>> 846beaccbf0f697f714c275289b3e5a436339577
